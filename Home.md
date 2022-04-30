@@ -1,27 +1,60 @@
-<!--
- * @Author: your name
- * @Date: 2022-04-16 17:39:21
- * @LastEditTime: 2022-04-16 20:26:35
- * @LastEditors: your name
- * @Description: 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
- * @FilePath: /undefined/Users/facebook/Documents/module/study/mac_os/web/etcdWp.io/README.md
--->
-<img src="https://github.com/workpieces/etcdWp.io/blob/main/icon/Logo.png" width="20%">
+### <center>使用说明  </center>
 
-## ETCDWp
+> Etcd是一种开源的分布式统一键值存储，用于分布式系统或计算机集群的共享配置、服务发现和调度协调。Etcd有助于促进更安全的自动更新，协调主机调度，并帮助设置容器的覆盖网络。
 
-* Lightweight ETCD desktop client
+> Etcd是许多其他项目的核心组件。最值得注意的是，它是Kubernetes的主要数据存储，也是容器编排事实上的标准系统。使用ETCD，云本地应用程序可以在单个服务器发生故障时保持更一致的正常运行时间和功能。应用程序从etCD读取数据并写入数据;分布式配置数据为节点配置提供冗余性和灵活性。
 
-* Support ETCD 2.x and ETcd 3.x
+#### 安装环境要求
+> macOS 11.0+
 
-* Support to add, delete, change and check key values
+#### 应用下载
+> [APP Store][1]
 
-* Support etCD resource and cluster status management
+> #### ![config!](../instructions/etcd.gif) 
+
+#### 功能介绍
+> #### KV键值灵活操作
+> * 支持增加、删除、修改、查看etcd的KV键值等操作。支持批量导入key-value，批量导出key-value。
+> 
+> #### 集群成员管理
+> * 增加etcd集群成员的增删改查，以及集群资源、leader状态等。
+
+> #### 便于使用
+> * 只有在绝对必要时才需要用户交互。
+
+> #### 日志监控
+> * 增加审计日志，增加操作员对etcd数据库操作等异常和结果信息的反馈
+
+> #### 特征
+> * 增加终端操作和etcd资源列表的使用
+
+> #### 意见与反馈
+> * 欢迎大家评论反馈问题[issues][2]，我们会密切关注
+> * 使用过程有足的地方，欢迎大家及时反馈意见与想法[idea][4]，会随时更新
+
+> ####安装 etcd 
+>   - 使用brew安装 
+>    * 确定 brew 是否有etcd包： brew search etcd 
+>    * 安装 brew install etcd 
+>    * 运行 etcd ![service!](../instructions/etcd_1.png)  
+> 	  * 启动etcd个应用 brew services start etcd  
+> 	  * 停止某个应用 brew services stop  
+> 	  * 查看etcd 服务 etcdctl endpoint health ![service!](../instructions/etcd_2.png)  
+>
+ 
+> #### etcdWp通用配置  ![config!](../instructions/etcd_creat.png)  
+> #### etcdWp首页  ![config!](../instructions/etcd_show.png)  
+> #### etcd put键值  ![config!](../instructions/etcd_put_value.png)  
+> #### etcd 显示界面  ![config!](../instructions/etcd_detail_show.png)  
+> #### etcd 更新键值  ![config!](../instructions/etcd_revise_icon.png)  
+
+> #### 问题反馈
+> 请联系我们：[issues][3]  
+> 邮箱地址: [email][2]
 
 
-Etcd (pronounced et-see-dee) is an open source distributed unified key-value store for shared configuration, service discovery, and scheduling coordination of distributed systems or clusters of computers. Etcd helps facilitate more secure automatic updates, coordinates scheduling to hosts, and helps set up the container's overlay network.
 
-Etcd is a core component of many other projects. Most notably, it is the primary data store for Kubernetes and the de facto standard system for container orchestration. Using ETCD, cloud native applications can maintain more consistent uptime and function in the event of individual server failures. The application reads data from etCD and writes to it; Distributed configuration data provides redundancy and flexibility for node configuration.
-
-## instructions
-![image](https://github.com/workpieces/etcdWp.io/blob/main/icon/etcdWpLogo.GIF)
+[1]: https://apps.apple.com/cn/app/etcdwp/id1617626187?mt=12
+[2]: workpieces_app@yeah.net
+[3]: https://github.com/workpieces/etcdWp/issues
+[4]: https://github.com/workpieces/etcdWp/issues
