@@ -10,7 +10,7 @@
 #### App Download
 > [APP Store][1]
 
-> #### ![config!](../instructions/etcd.gif)
+> #### ![config!](https://user-images.githubusercontent.com/26895243/166102962-09524fbd-7956-44a8-99f6-6fcfbeb4401e.gif)
 
 #### Features
 > #### KV key value flexible operation
