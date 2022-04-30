@@ -8,9 +8,10 @@
 > macOS 11.0+
 
 #### 应用下载
+
 > [APP Store][1]
 
-> #### ![config!](../instructions/etcd.gif) 
+> #### ![config!](https://user-images.githubusercontent.com/26895243/166102962-09524fbd-7956-44a8-99f6-6fcfbeb4401e.gif)
 
 #### 功能介绍
 > #### KV键值灵活操作
