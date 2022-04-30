@@ -43,11 +43,16 @@
 > 	  * 查看etcd 服务 etcdctl endpoint health ![service!](../instructions/etcd_2.png)  
 >
  
-> #### etcdWp通用配置  ![config!](../instructions/etcd_creat.png)  
-> #### etcdWp首页  ![config!](../instructions/etcd_show.png)  
-> #### etcd put键值  ![config!](../instructions/etcd_put_value.png)  
-> #### etcd 显示界面  ![config!](../instructions/etcd_detail_show.png)  
-> #### etcd 更新键值  ![config!](../instructions/etcd_revise_icon.png)  
+> #### etcdWp通用配置  <img width="1421" alt="etcd_creat" src="https://user-images.githubusercontent.com/26895243/166102995-47c3d123-46fe-4644-b887-0017afdfce71.png">
+
+> #### etcdWp首页  <img width="1421" alt="etcd_show" src="https://user-images.githubusercontent.com/26895243/166103016-de5a5753-8924-4f2e-8163-fd9b2d807bef.png">
+
+> #### etcd put键值  <img width="730" alt="etcd_put_value" src="https://user-images.githubusercontent.com/26895243/166103061-4f55bbb4-991e-4179-9904-517b369b10e8.png">
+
+> #### etcd 显示界面  ![etcd_detail_show](https://user-images.githubusercontent.com/26895243/166103028-ffdf5948-2f7c-49d3-b1b7-fa1bc8223d7c.png)
+
+> #### etcd 更新键值 ![etcd_revise_icon](https://user-images.githubusercontent.com/26895243/166103044-df1faf3a-b8e9-4e48-bbaf-6a07985c5b9c.png)
+
 
 > #### 问题反馈
 > 请联系我们：[issues][3]  
