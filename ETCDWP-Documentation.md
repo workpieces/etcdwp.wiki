@@ -32,7 +32,7 @@
 > * Comments and feedback are welcome [issues][2], we will pay close attention
 > * There is a place for the use process, and you are welcome to give feedback and ideas in time [idea][4], which will be updated at any time
 
-> ####install etcd
+> #### install etcd
 > - install with brew
 > * Determine if brew has the etcd package: brew search etcd
 > * install brew install etcd
