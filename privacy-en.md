@@ -1,4 +1,4 @@
-##<center> Privacy Policy <center>
+## <center> Privacy Policy <center>
 #### Effective Date: April 20, 2022
 
 > This page introduces you to our policy on the collection, use and disclosure of personal data when you use our services, and your choices in relation to that data. </br>
