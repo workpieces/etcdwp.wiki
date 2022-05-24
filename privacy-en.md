@@ -8,7 +8,7 @@
 > We collect several different types of information for various purposes to provide and improve our services to you. </br>
 Types of data collected
 
-#####personal information
+##### personal information
 > When using our Services, we may ask you to provide us with certain personally identifiable information (“Personal Data”) that can be used to contact or identify you. Personally identifiable information may include, but is not limited to:
 >
 > ###### Cookies and Usage Data
